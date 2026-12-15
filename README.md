@@ -34,7 +34,7 @@
 
 ## ปัญหาที่ 1 ส่องคำร้องขอ
 
-**เว็บไซต์ที่ใช้:** [ชื่อเว็บไซต์] — <[https://...](https://th.puma.com/th/th/home?utm_medium=BS&utm_source=GGL&utm_campaign=BS_GGL_TH&gad_source=1&gad_campaignid=21256914635&gbraid=0AAAAAC8EoW-f1ppkSB1Z2UFpaNxHAbr1y&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cMYLAM0FVYZWDyq1iYYibrb6-3KuhWl8kvI9jyE5_a0PtMSxho-gUQaAq_DEALw_wcB)>
+**เว็บไซต์ที่ใช้:** [Puma] — <[https://th.puma.com/th/th/home?utm_medium=BS&utm_source=GGL&utm_campaign=BS_GGL_TH&gad_source=1&gad_campaignid=21256914635&gbraid=0AAAAAC8EoW-f1ppkSB1Z2UFpaNxHAbr1y&gclid=Cj0KCQiAxP7YBhDGARIsAGY43cMYLAM0FVYZWDyq1iYYibrb6-3KuhWl8kvI9jyE5_a0PtMSxho-gUQaAq_DEALw_wcB]>
 
 ### 1.1 คำร้องขอที่บันทึกจาก DevTools (แท็บ Network)
 
@@ -46,7 +46,7 @@
 
 <!-- ประเภท: HTML / CSS / รูป / JS · :---: คือจัดกึ่งกลาง ---: ชิดขวา :--- ชิดซ้าย -->
 
-![หน้าจอแท็บ Network](images/p1-network.png)
+![หน้าจอแท็บ Network](Untitled.png)
 
 ### 1.2 เปิด URL ที่ไม่มีอยู่จริง
 
@@ -134,20 +134,27 @@
 ## ปัญหาที่ 4 งานหายเพราะไม่มีประวัติ
 
 - **ลิงก์ Repository:** <https://github.com/[ชื่อผู้ใช้]/itm231-lab01>
-- **จำนวน commit:** ...
+- **จำนวน commit:** 9
 
 ผลจาก `git log --oneline`:
 
-```text
-วางผลลัพธ์ที่นี่
+```
+7139e4e (HEAD -> main, origin/main, origin/HEAD) Update README.md
+45d2510 Add files via upload
+0929b6f อีกนิด.md
+be7dd2e Add files via upload
+d4cd2fc ยังไม่เสด.md
+0a2b877 ทำถึง4.md
+7c1e8be ทำถึง4.1.md
+3fdb568 Add files via upload
 ```
 
 ตรวจตนเองก่อนส่ง:
 
-- [ ] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
-- [ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
-- [ ] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
-- [ ] ไม่มีไฟล์ลับ เช่น `.env`
+- [ ✓] ตั้ง `user.name` และ `user.email` ตรงกับบัญชี GitHub
+- [✓ ] commit อย่างน้อย 2 ครั้ง ข้อความสื่อความหมาย
+- [ ✓] push ขึ้น GitHub แล้ว เปิดลิงก์ในหน้าต่างไม่ระบุตัวตนได้
+- [ ✓] ไม่มีไฟล์ลับ เช่น `.env`
 
 ---
 
@@ -193,5 +200,5 @@
 <!-- ถ้าไม่ได้ใช้ ให้เขียนว่า "ไม่ได้ใช้" -->
 
 | ปัญหา | เครื่องมือ | ใช้ช่วยเรื่องใด | สิ่งที่ตรวจหรือแก้เอง |
-|-------|-----------|----------------|----------------------|
-| ...   | ...       | ...            | ...                  |
+|-------|-----------|----------------|
+ปัญหาที่ 1 (สถาปัตยกรรม 3 ชั้น) | Gemini | อธิบายหลักการแบ่งชั้นการทำงาน (นำเสนอ / ประมวลผล / ข้อมูล) และช่วยเกลาคำอธิบายเหตุผล | ตรวจสอบความถูกต้องของแต่ละงานและเรียบเรียงคำตอบให้กระชับตามโจทย์ |
