@@ -181,7 +181,7 @@
 
 ### 5.3 ผลลัพธ์
 
-![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
+![หน้า shop.php ที่แสดงผลถูกต้อง](485ec36a-74c1-4d88-8a34-b193841091c2.png)
 
 - [ ✓] View page source แล้วไม่พบโค้ด PHP
 - [✓ ] commit และ push shop.php ขึ้น Repository แล้ว
