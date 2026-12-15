@@ -169,15 +169,22 @@
 ส่วนของโค้ดที่เพิ่ม:
 
 ```php
-// วางเฉพาะส่วนที่เพิ่มหรือแก้ ไม่ต้องวางทั้งไฟล์
+//<?php
+    date_default_timezone_set('Asia/Bangkok');
+    $ShopName = 'ITM Coffee Shop';
+    $now = date('d/m/Y H:i');
+
+    $features = 'อเมริกาโน่';
+    $price = 60;
+?>
 ```
 
 ### 5.3 ผลลัพธ์
 
 ![หน้า shop.php ที่แสดงผลถูกต้อง](images/p5-shop.png)
 
-- [ ] View page source แล้วไม่พบโค้ด PHP
-- [ ] commit และ push shop.php ขึ้น Repository แล้ว
+- [ ✓] View page source แล้วไม่พบโค้ด PHP
+- [✓ ] commit และ push shop.php ขึ้น Repository แล้ว
 
 ---
 
